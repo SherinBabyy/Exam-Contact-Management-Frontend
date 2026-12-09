@@ -1,7 +1,7 @@
 import { Box, Stack, Typography, Divider } from "@mui/material";
 import React from "react";
 import { Link } from "react-router-dom";
-import { RiContactsBook3Line } from "react-icons/ri";
+import { IoMdContact } from "react-icons/io";
 import "./Footer.css";
 
 function Footer() {
@@ -26,7 +26,7 @@ function Footer() {
             spacing={1}
             sx={{ alignItems: "center", mb: 2 }}
           >
-            <RiContactsBook3Line size={30} />
+           <IoMdContact size={30}/>
 
             <Typography
               sx={{
