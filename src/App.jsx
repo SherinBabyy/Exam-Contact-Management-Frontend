@@ -18,6 +18,7 @@ function App() {
       <Route path='/' element={<Home/>}/>
       <Route path='/my-contacts' element={<ContactPage/>}/>
       <Route path='/add-contact' element={<AddPage/>}/>
+      <Route path='/:id/edit-contact' element={<AddPage/>}/>
      </Routes>
      <Footer/>
      <ToastContainer

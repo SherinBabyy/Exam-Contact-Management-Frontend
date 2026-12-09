@@ -1,0 +1,31 @@
+
+.contact-addBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0353F0;
+    color: #ffffff;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.contact-addBtn:hover {
+    background-color: #0242C0;
+}
+
+.contact-search {
+    display: flex;
+    align-items: center;
+    padding: 12px 18px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.contact-search:focus-within {
+    border-color: #0353F0;
+}

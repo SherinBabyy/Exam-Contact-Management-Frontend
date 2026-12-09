@@ -1,0 +1,13 @@
+.nav-links{
+
+    color:#000000;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-links:hover{
+    text-decoration:underline;
+    color:#0353F0;
+
+}
